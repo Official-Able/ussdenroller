@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/bg"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginBottom="16dp"
+        android:text="Single Enrollment"
+        android:textColor="@color/navy"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txtDisplayNumber"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginBottom="16dp"
+        android:background="@android:drawable/edit_text"
+        android:gravity="center"
+        android:hint="Enter Number"
+        android:textColor="@color/navy"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <GridLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:columnCount="3"
+        android:rowCount="4">
+
+        <Button android:id="@+id/key1" style="@style/KeyStyle" android:text="1" />
+        <Button android:id="@+id/key2" style="@style/KeyStyle" android:text="2" />
+        <Button android:id="@+id/key3" style="@style/KeyStyle" android:text="3" />
+        <Button android:id="@+id/key4" style="@style/KeyStyle" android:text="4" />
+        <Button android:id="@+id/key5" style="@style/KeyStyle" android:text="5" />
+        <Button android:id="@+id/key6" style="@style/KeyStyle" android:text="6" />
+        <Button android:id="@+id/key7" style="@style/KeyStyle" android:text="7" />
+        <Button android:id="@+id/key8" style="@style/KeyStyle" android:text="8" />
+        <Button android:id="@+id/key9" style="@style/KeyStyle" android:text="9" />
+        <Button android:id="@+id/keyClear" style="@style/KeyStyle" android:backgroundTint="@color/error" android:text="C" android:textColor="@android:color/white" />
+        <Button android:id="@+id/key0" style="@style/KeyStyle" android:text="0" />
+        <Button android:id="@+id/keyDel" style="@style/KeyStyle" android:text="⌫" />
+
+    </GridLayout>
+
+    <Button
+        android:id="@+id/btnEnrollNow"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginTop="24dp"
+        android:backgroundTint="@color/navy"
+        android:text="ENROLL"
+        android:textColor="@android:color/white"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+</LinearLayout>

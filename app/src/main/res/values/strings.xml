@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">UssdEnroller</string>
+    <string name="title_main">USSD Enroller</string>
+    <string name="upload_csv">Upload CSV</string>
+    <string name="start">START</string>
+    <string name="stop">STOP</string>
+    <string name="no_file">No file loaded</string>
+</resources>
